@@ -2,6 +2,10 @@
 
 # Laravel Rust Benefit
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-benefit?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-benefit/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-benefit/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-benefit/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-benefit?style=flat-square)](LICENSE.md)
+
 Translatable benefits for [Laravel for Rust](https://laravel.com/rust): one `benefits` table with a translatable name and description, a unique slug and a locale fallback.
 
 Rust port of [jeffersongoncalves/laravel-benefit](https://github.com/jeffersongoncalves/laravel-benefit).
